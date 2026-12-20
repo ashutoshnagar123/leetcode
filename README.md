@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0001-two-sum) |
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ashutoshnagar123/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0001-two-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshnagar123/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
