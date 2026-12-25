@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/ashutoshnagar123/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/ashutoshnagar123/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ashutoshnagar123/leetcode/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -42,11 +43,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ashutoshnagar123/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshnagar123/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
