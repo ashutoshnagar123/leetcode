@@ -12,6 +12,7 @@ class Solution {
             int mid = s + (e-s)/2;
 
             if(mid==x/mid){
+                ans=mid;
                 return mid;
             }else if(mid<x/mid){
                 ans=mid;
