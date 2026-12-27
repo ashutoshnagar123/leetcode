@@ -45,12 +45,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ashutoshnagar123/leetcode/tree/master/0242-valid-anagram) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ashutoshnagar123/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ashutoshnagar123/leetcode/tree/master/0242-valid-anagram) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshnagar123/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ashutoshnagar123/leetcode/tree/master/0022-generate-parentheses) |
+| [0242-valid-anagram](https://github.com/ashutoshnagar123/leetcode/tree/master/0242-valid-anagram) |
 ## Dynamic Programming
 |  |
 | ------- |
