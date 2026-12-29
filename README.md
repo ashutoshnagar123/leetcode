@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/ashutoshnagar123/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ashutoshnagar123/leetcode/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ashutoshnagar123/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ashutoshnagar123/leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/ashutoshnagar123/leetcode/tree/master/0125-valid-palindrome) |
 ## Prefix Sum
