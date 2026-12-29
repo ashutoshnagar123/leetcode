@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/ashutoshnagar123/leetcode/tree/master/0006-zigzag-conversion) |
 | [0022-generate-parentheses](https://github.com/ashutoshnagar123/leetcode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/ashutoshnagar123/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ashutoshnagar123/leetcode/tree/master/0242-valid-anagram) |
