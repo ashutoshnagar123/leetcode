@@ -1,22 +1,17 @@
 class Solution {
     public int[] twoSum(int[] numbers, int target) {
-        int n=numbers.length;
-        int start=0;
-        int end=n-1;
-        int sum=0;
+        int i=0;
+        int j=numbers.length-1;
 
-        while(start<end){
-
-            sum=numbers[start]+numbers[end];
-
-            if(sum==target){
-                return new int[]{start + 1, end + 1};
-            }else if(sum<target){
-                start++;
+        while(i<j){
+            if(numbers[i]+numbers[j]<target){
+                i++;
+            }else if(numbers[i]+numbers[j]>target){
+                j--;
             }else{
-                end--;
+                return new int[]{i+1,j+1};
             }
         }
-        return new int[]{-1, -1};
+        return null;
     }
 }
