@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ashutoshnagar123/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/ashutoshnagar123/leetcode/tree/master/0217-contains-duplicate) |
+| [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/ashutoshnagar123/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ashutoshnagar123/leetcode/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/ashutoshnagar123/leetcode/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
+| [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ashutoshnagar123/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ashutoshnagar123/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/ashutoshnagar123/leetcode/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
+| [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
 ## Backtracking
 |  |
 | ------- |
@@ -113,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/ashutoshnagar123/leetcode/tree/master/0724-find-pivot-index) |
 ## Binary Search
 |  |
@@ -122,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/ashutoshnagar123/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ashutoshnagar123/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/ashutoshnagar123/leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
