@@ -1,15 +1,15 @@
 class Solution {
-    static boolean isValidAnswer(int[] arr, int k, int minHours){
-        int bananaCount=0;
+    static boolean isValidAnswer(int[] arr, int h, int k){
+        int hours = 0;
         int n=arr.length;
         for(int i=0; i<n; i++){
-            bananaCount += Math.ceil((double)arr[i] / minHours);
-            if(bananaCount > k){
+            hours += (arr[i] + k - 1) / k;
+            if(hours > h){
                     return false;
-                }
+            }
         
     }
-    return true;
+     return true;
     }
     public int minEatingSpeed(int[] piles, int h) {
         Arrays.sort(piles);
