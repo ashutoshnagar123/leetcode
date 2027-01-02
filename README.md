@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ashutoshnagar123/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashutoshnagar123/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashutoshnagar123/leetcode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ashutoshnagar123/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshnagar123/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ashutoshnagar123/leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/ashutoshnagar123/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashutoshnagar123/leetcode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/ashutoshnagar123/leetcode/tree/master/0410-split-array-largest-sum) |
+| [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashutoshnagar123/leetcode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ashutoshnagar123/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ashutoshnagar123/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/ashutoshnagar123/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/ashutoshnagar123/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ashutoshnagar123/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ashutoshnagar123/leetcode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 ## Ternary Search
 |  |
 | ------- |
